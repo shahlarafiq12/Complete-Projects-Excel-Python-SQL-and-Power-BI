@@ -1,0 +1,31 @@
+product_id,product_name,category,price,stock
+1,Laptop,Electronics,120000,15
+2,Mobile Phone,Electronics,65000,20
+3,Keyboard,Accessories,2500,40
+4,Mouse,Accessories,1200,50
+5,Headphones,Electronics,4500,30
+6,Office Chair,Furniture,18000,12
+7,Desk Lamp,Furniture,3500,25
+8,Monitor,Electronics,42000,10
+9,USB Drive,Accessories,1800,60
+10,Printer,Electronics,28000,8
+11,Laptop,Electronics,120000,15
+12,Mobile Phone,Electronics,65000,20
+13,Keyboard,Accessories,2500,40
+14,Mouse,Accessories,1200,50
+15,Headphones,Electronics,4500,30
+16,Office Chair,Furniture,18000,12
+17,Desk Lamp,Furniture,3500,25
+18,Monitor,Electronics,42000,10
+19,USB Drive,Accessories,1800,60
+20,Printer,Electronics,28000,8
+21,Laptop,Electronics,120000,15
+22,Mobile Phone,Electronics,65000,20
+23,Keyboard,Accessories,2500,40
+24,Mouse,Accessories,1200,50
+25,Headphones,Electronics,4500,30
+26,Office Chair,Furniture,18000,12
+27,Desk Lamp,Furniture,3500,25
+28,Monitor,Electronics,42000,10
+29,USB Drive,Accessories,1800,60
+30,Printer,Electronics,28000,8
