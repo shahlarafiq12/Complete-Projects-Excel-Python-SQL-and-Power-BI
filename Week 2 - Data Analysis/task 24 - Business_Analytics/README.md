@@ -64,5 +64,5 @@ Created an interactive Retail Business Analytics Dashboard containing:
 ## Project Summary
 
 This project demonstrates an end-to-end data analytics workflow, from SQL data extraction and Python-based data cleaning to interactive dashboard development in Power BI.
-**Week:** 2  
+
 **Task:** 24 – Advanced End-to-End Analytics
