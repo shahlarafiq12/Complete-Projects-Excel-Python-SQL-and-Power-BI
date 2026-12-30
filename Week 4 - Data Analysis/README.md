@@ -1,6 +1,3 @@
-
-# CODIORA HOUSE – Week 4 Data Analysis
-
 ## Project Overview
 
 This repository contains my Week 4 Data Analysis at CODIORA HOUSE (PRIVATE) LIMITED.
