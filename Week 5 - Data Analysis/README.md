@@ -1,7 +1,7 @@
 
 ### 1. Project Overview
 
-This workbook contains three Excel-based data analysis projects completed as part of Week 5 internship tasks. It includes student performance comparison, sales and profit analysis, and an interactive business performance dashboard.
+This workbook contains three Excel-based data analysis projects completed. It includes student performance comparison, sales and profit analysis, and an interactive business performance dashboard.
 
 The workbook uses fictional practice data for learning and analysis purposes.
 
