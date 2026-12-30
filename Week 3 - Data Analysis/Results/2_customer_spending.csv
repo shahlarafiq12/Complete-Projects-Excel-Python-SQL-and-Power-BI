@@ -1,0 +1,11 @@
+customer_id,customer_name,city,total_orders,items_bought,total_spending
+2,Sara Khan,Karachi,2,4,260000
+1,Ali Ahmed,Lahore,2,2,240000
+8,Zara Ahmed,Karachi,2,4,168000
+6,Fatima Khan,Faisalabad,2,4,72000
+10,Hina Rauf,Islamabad,2,2,56000
+9,Bilal Hussain,Peshawar,2,10,18000
+3,Ahmed Raza,Islamabad,2,4,10000
+5,Usman Ali,Multan,2,2,9000
+4,Ayesha Noor,Lahore,2,6,7200
+7,Hamza Malik,Lahore,2,2,7000
