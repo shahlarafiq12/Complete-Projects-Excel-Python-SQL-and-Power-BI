@@ -1,0 +1,21 @@
+order_id,order_date,customer_name,city,product_name,category,quantity,total_amount
+1,1/5/2026,Ali Ahmed,Lahore,Laptop,Electronics,1,120000
+2,1/6/2026,Sara Khan,Karachi,Mobile Phone,Electronics,2,130000
+3,1/7/2026,Ahmed Raza,Islamabad,Keyboard,Accessories,2,5000
+4,1/8/2026,Ayesha Noor,Lahore,Mouse,Accessories,3,3600
+5,1/9/2026,Usman Ali,Multan,Headphones,Electronics,1,4500
+6,1/10/2026,Fatima Khan,Faisalabad,Office Chair,Furniture,2,36000
+7,1/11/2026,Hamza Malik,Lahore,Desk Lamp,Furniture,1,3500
+8,1/12/2026,Zara Ahmed,Karachi,Monitor,Electronics,2,84000
+9,1/13/2026,Bilal Hussain,Peshawar,USB Drive,Accessories,5,9000
+10,1/14/2026,Hina Rauf,Islamabad,Printer,Electronics,1,28000
+11,1/5/2026,Ali Ahmed,Lahore,Laptop,Electronics,1,120000
+12,1/6/2026,Sara Khan,Karachi,Mobile Phone,Electronics,2,130000
+13,1/7/2026,Ahmed Raza,Islamabad,Keyboard,Accessories,2,5000
+14,1/8/2026,Ayesha Noor,Lahore,Mouse,Accessories,3,3600
+15,1/9/2026,Usman Ali,Multan,Headphones,Electronics,1,4500
+16,1/10/2026,Fatima Khan,Faisalabad,Office Chair,Furniture,2,36000
+17,1/11/2026,Hamza Malik,Lahore,Desk Lamp,Furniture,1,3500
+18,1/12/2026,Zara Ahmed,Karachi,Monitor,Electronics,2,84000
+19,1/13/2026,Bilal Hussain,Peshawar,USB Drive,Accessories,5,9000
+20,1/14/2026,Hina Rauf,Islamabad,Printer,Electronics,1,28000
