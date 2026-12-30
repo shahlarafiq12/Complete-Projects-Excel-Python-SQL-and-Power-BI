@@ -75,8 +75,4 @@ The objective is to continue and improve the existing Data Analysis project from
 - Power_BI – Power BI reports and screenshots.
 - Final_Report – Business insights and final documentation.
 
-## Progress
-
-Week 4 tasks will be completed and tested step by step. All work will build upon the existing project and contribute toward the final Week 8 project.
-
 **Learn. Build. Improve.**
